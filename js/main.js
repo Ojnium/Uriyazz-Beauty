@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 name: 'Chioma Okafor',
                 service: 'Volume Lash Set',
                 rating: 5,
-                text: 'Absolutely stunning! Uniyazz transformed my lashes. The volume set is so luxurious and natural-looking. I\'ve never felt more beautiful. This is the only place I\'ll go for lashes!',
+                text: 'Absolutely stunning! Uriyazz transformed my lashes. The volume set is so luxurious and natural-looking. I\'ve never felt more beautiful. This is the only place I\'ll go for lashes!',
                 image: null,
                 date: new Date('2026-06-22').toISOString()
             },
